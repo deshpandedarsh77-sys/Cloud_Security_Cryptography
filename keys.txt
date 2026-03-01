@@ -1,0 +1,8 @@
+Open two terminals ,
+
+Forntend :
+         npm start 
+Backend :
+         uvicorn main:app --reload
+
+These are the only two commands required to start the website >
